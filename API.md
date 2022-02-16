@@ -1,1 +1,1 @@
-This API created for Webmin module developers for better interaction with the theme core.
+This API documentation is created for Webmin module developers for better interaction with the theme core.
