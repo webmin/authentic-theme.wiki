@@ -1,0 +1,1 @@
+This API created for Webmin module developers for better interaction with the theme core.
